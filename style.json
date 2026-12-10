@@ -1,0 +1,30 @@
+{
+  "channel": "YOUR CHANNEL",
+  "tagline": "A DOCUMENTARY",
+  "palette": {
+    "ink": "#04060c",
+    "navy": "#0a1330",
+    "accent": "#3d5cff",
+    "glow": "#9cdcff",
+    "silver": "#b9c2d8",
+    "white": "#f4f6fc",
+    "tint": "#1b2c80"
+  },
+  "fonts": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "voice": {
+    "name": "en-US-ChristopherNeural",
+    "rate": "+6%",
+    "pitch": "-6Hz"
+  },
+  "captions": true,
+  "_help": {
+    "palette": "ink = darkest background, navy = second background, accent = lines/bars/buttons, glow = highlights, kickers and active caption word, silver = secondary text, white = main text, tint = colour wash over all footage",
+    "fonts.sans": "Inter | Montserrat | Oswald | Bebas Neue | Playfair Display | Space Grotesk (add more in engine/src/fonts.ts)",
+    "fonts.mono": "JetBrains Mono | IBM Plex Mono | Space Mono",
+    "voice.name": "Any Microsoft Edge neural voice. List them with: python -m edge_tts --list-voices",
+    "captions": "true or false"
+  }
+}

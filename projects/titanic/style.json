@@ -1,0 +1,20 @@
+{
+ "palette": {
+  "ink": "#0b0907",
+  "navy": "#1c150e",
+  "accent": "#c8963e",
+  "glow": "#f1d29a",
+  "silver": "#cdbfa6",
+  "white": "#f7f1e6",
+  "tint": "#6b4518"
+ },
+ "fonts": {
+  "sans": "Playfair Display",
+  "mono": "IBM Plex Mono"
+ },
+ "voice": {
+  "name": "en-GB-RyanNeural",
+  "rate": "+2%",
+  "pitch": "-4Hz"
+ }
+}

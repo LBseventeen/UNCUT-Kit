@@ -1,0 +1,63 @@
+{
+ "sources": {
+  "depart": "cm_titanic_departing_southampton.jpg",
+  "ship": "cm_rms_titanic_3.jpg",
+  "fitout": "cm_rms_titanic_being_fitted_out_at_harland_.jpg",
+  "launch": "cm_rms_titanic_ready_for_launch_1911.jpg",
+  "boats": "cm_carpathia_titanic_lifeboats.jpg",
+  "berg": "cm_titanic_iceberg.jpg",
+  "berg2": "cm_titanic_iceberg_1912.jpg",
+  "stairs": "cm_grand_staircase_aboard_the_rms_olympic_w.jpg",
+  "sinking": "cm_wiener_bilder_cover_21_april_1912_titani.jpg",
+  "rescue": "cm_survivors_of_titanic_on_carpathia.jpg",
+  "nyt": "cm_titanic_nyt.jpg",
+  "wreck": "cm_titanic_wreck_bow.jpg"
+ },
+ "gaps": {"h1": 0.8, "h2": 0.6, "h3": 1.4, "h4": 0.5, "h5": 0.6, "h6": 0.3, "h7": 2.2},
+ "music": [
+  {"file": "Hitman.mp3", "ss": 28.0, "from": "start", "to": "h3", "toOff": -0.1, "gain": -8, "fin": 0.8, "fout": 0.5},
+  {"file": "Touching_Moments_Two_-_Higher.mp3", "ss": 0.0, "from": "h3", "fromOff": -0.3, "to": "h5", "gain": -2, "fin": 0.6, "fout": 0.15},
+  {"file": "Hitman.mp3", "ss": 50.8, "from": "h5", "fromOff": -0.12, "to": "end", "gain": -6, "fin": 0.01, "fout": 1.2}
+ ],
+ "shots": {
+  "h1": [
+   {"kind": "clip", "tr": "fade", "src": ["depart", 0], "archive": "ARCHIVE · 1912", "pos": "50% 60%",
+    "card": {"k": "WHITE STAR LINE", "title": "RMS Titanic", "meta": ["Date      14 Apr 1912", "Time      11:40 p.m.", "Position  North Atlantic"], "icon": "doc"}},
+   {"kind": "clip", "tr": "dissolve", "cut": "In", "src": ["ship", 0], "archive": "ARCHIVE · 1912", "zoomOut": true,
+    "lt": {"k": "THE SHIP", "title": "The largest ship afloat", "sub": "Built by Harland & Wolff, Belfast", "at": 0.3}},
+   {"kind": "split", "tr": "push", "cut": "steaming", "src": ["fitout", 0], "archive": "ARCHIVE · 1912",
+    "panel": {"k": "THE SHIP", "title": "Titanic", "rows": [["LENGTH", "882 ft 9 in"], ["FUNNELS", "4"], ["MAIDEN VOYAGE", "April 1912"], ["ROUTE", "Southampton → New York"]]}}
+  ],
+  "h2": [
+   {"kind": "stat", "tr": "blur", "src": ["launch", 0], "kicker": "THE NUMBERS",
+    "stats": [["882", "FEET LONG", "about 269 metres", "Eight"], ["2,200+", "ON BOARD", "passengers and crew", "More"]]},
+   {"kind": "clip", "tr": "dissolve", "cut": "And@2", "src": ["boats", 0], "archive": "ARCHIVE · 1912",
+    "lt": {"k": "THE LIFEBOATS", "title": "20 boats · 1,178 seats", "sub": "For about 2,224 people", "at": 0.3}}
+  ],
+  "h3": [
+   {"kind": "brand", "tr": "light", "src": ["berg", 0], "word": "ICEBERG", "kicker": "11:40 P.M.", "sub": "37 SECONDS FROM WARNING TO IMPACT", "heart": true, "archive": "1912"}
+  ],
+  "h4": [
+   {"kind": "clip", "tr": "light", "src": ["depart", 0], "archive": "ARCHIVE · 1912", "rewind": true, "pos": "50% 60%", "date": {"k": "REWIND", "d": "10 April 1912"}},
+   {"kind": "clip", "tr": "dissolve", "cut": "most", "src": ["stairs", 0], "archive": "ARCHIVE · 1911",
+    "lt": {"k": "FIRST CLASS", "title": "A floating palace", "sub": "The Grand Staircase (pictured on sister ship Olympic)", "at": 0.3}},
+   {"kind": "quote", "tr": "blur", "cut": "practically", "src": ["launch", 0], "kicker": "THE CLAIM", "quote": "Practically unsinkable.", "who": "The Shipbuilder magazine, 1911"}
+  ],
+  "h5": [
+   {"kind": "tri", "tr": "drop", "src": ["berg2", 0],
+    "panels": [
+     {"src": ["berg2", 0], "key": "impact", "pos": "50% 40%", "title": "The impact", "sub": "Starboard bow, 11:40 p.m."},
+     {"src": ["sinking", 0], "key": "flooding", "pos": "50% 70%", "title": "The flooding", "sub": "The bow begins to sink"},
+     {"src": ["rescue", 0], "key": "lifeboats", "pos": "50% 50%", "title": "The lifeboats", "sub": "Many launched half-empty"}
+    ]}
+  ],
+  "h6": [
+   {"kind": "clip", "tr": "push", "src": ["nyt", 0], "archive": "ARCHIVE · 1912", "pos": "50% 18%", "tail": 1.8,
+    "card": {"k": "THE NEW YORK TIMES · 16 APR 1912", "title": "“Titanic sinks four hours after hitting iceberg”", "meta": ["Lost      1,500+", "Rescued   ~710 by Carpathia"], "icon": "doc", "at": 0.6},
+    "lt": {"k": "15 APRIL 1912 · 2:20 A.M.", "title": "The Titanic is gone", "at": 1.0}}
+  ],
+  "h7": [
+   {"kind": "title", "tr": "blur", "src": ["wreck", 0], "title": "Titanic", "sub": "The unsinkable ship"}
+  ]
+ }
+}

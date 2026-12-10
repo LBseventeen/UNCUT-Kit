@@ -1,0 +1,59 @@
+{
+ "sources": {
+  "launch": "nasa_launch.mp4",
+  "broll": "nasa_broll.mp4",
+  "moon": "nasa_moonwalk.mp4",
+  "crew": "na_8903695.jpg",
+  "jfk": "cm_kennedy_giving_historic_speech_to_congre.jpg",
+  "liftoff": "na_8909250.jpg"
+ },
+ "gaps": {"h1": 0.9, "h2": 0.6, "h3": 0.8, "h4": 0.5, "h5": 0.6, "h6": 0.3, "h7": 2.2},
+ "music": [
+  {"file": "Hitman.mp3", "ss": 28.0, "from": "start", "to": "h3", "toOff": -0.1, "gain": -8, "fin": 0.8, "fout": 0.5},
+  {"file": "Touching_Moments_Two_-_Higher.mp3", "ss": 0.0, "from": "h3", "fromOff": -0.3, "to": "h5", "toOff": 0.0, "gain": -2, "fin": 0.6, "fout": 0.15},
+  {"file": "Hitman.mp3", "ss": 50.8, "from": "h5", "fromOff": -0.12, "to": "end", "gain": -6, "fin": 0.01, "fout": 1.2}
+ ],
+ "shots": {
+  "h1": [
+   {"kind": "clip", "tr": "fade", "src": ["launch", 1074], "aud": -60, "archive": "NASA FILM · 1969",
+    "card": {"k": "NASA · KENNEDY SPACE CENTER", "title": "Launch Complex 39A", "meta": ["Date      16 Jul 1969", "Time      9:32 a.m. EDT", "Mission   Apollo 11"], "icon": "doc"}},
+   {"kind": "clip", "tr": "dissolve", "cut": "million", "src": ["broll", 717.5], "aud": -60,
+    "lt": {"k": "THE CROWD", "title": "A million spectators", "sub": "Beaches and roads around Cape Kennedy, Florida", "at": 0.3}},
+   {"kind": "split", "tr": "push", "cut": "On", "src": ["broll", 330], "aud": -60, "pos": "50% 50%",
+    "panel": {"k": "THE ROCKET", "title": "Saturn V", "rows": [["HEIGHT", "363 ft"], ["STAGES", "3"], ["CREW", "3"], ["DESTINATION", "The Moon"]]}}
+  ],
+  "h2": [
+   {"kind": "stat", "tr": "blur", "src": ["launch", 1086], "kicker": "THE MACHINE", "aud": -60,
+    "stats": [["363", "FEET TALL", "from base to escape tower", "Three"], ["7.5M", "POUNDS OF THRUST", "at the moment of liftoff", "Seven"]]},
+   {"kind": "clip", "tr": "dissolve", "cut": "And@3", "src": ["broll", 412], "aud": -60,
+    "lt": {"k": "THE CREW", "title": "Three men on top", "sub": "Suiting up, morning of 16 July 1969", "at": 0.3}}
+  ],
+  "h3": [
+   {"kind": "split", "tr": "dissolve", "src": ["crew", 0], "aud": -60, "pos": "50% 35%",
+    "panel": {"k": "THE CREW", "title": "Apollo 11", "rows": [["COMMANDER", "Neil Armstrong"], ["LUNAR MODULE", "Buzz Aldrin"], ["COMMAND MODULE", "Michael Collins"]]}}
+  ],
+  "h4": [
+   {"kind": "clip", "tr": "light", "src": ["jfk", 0], "archive": "ARCHIVE · 1961", "rewind": true, "aud": -60, "date": {"k": "REWIND", "d": "May 1961"}},
+   {"kind": "clip", "tr": "cut", "cut": "promise", "src": ["jfk", 0], "archive": "ARCHIVE · 1961", "aud": -60, "zoomOut": true,
+    "card": {"k": "U.S. CONGRESS · JOINT SESSION", "title": "“Before this decade is out”", "meta": ["Date      25 May 1961", "Speaker   John F. Kennedy", "Goal      A man on the Moon"], "icon": "doc", "at": 0.3}},
+   {"kind": "clip", "tr": "dissolve", "cut": "A@2", "src": ["broll", 1172], "aud": -60,
+    "lt": {"k": "THE GOAL", "title": "The Moon by 1970", "sub": "384,400 km from Earth", "at": 0.35}}
+  ],
+  "h5": [
+   {"kind": "tri", "tr": "drop", "src": ["broll", 690], "aud": -60,
+    "panels": [
+     {"src": ["broll", 690], "key": "countdown", "pos": "50% 50%", "title": "The countdown", "sub": "Launch Control, Kennedy Space Center"},
+     {"src": ["broll", 736], "key": "ignition", "pos": "50% 50%", "title": "The ignition", "sub": "Five F-1 engines light up"},
+     {"src": ["broll", 842], "key": "liftoff", "pos": "50% 50%", "title": "The liftoff", "sub": "9:32 a.m., right on time"}
+    ]}
+  ],
+  "h6": [
+   {"kind": "clip", "tr": "push", "src": ["moon", 1300], "aud": -60, "tail": 1.8,
+    "card": {"k": "LIVE TV · 20 JULY 1969", "title": "“One small step”", "meta": ["Location  Sea of Tranquility", "Audience  ~600 million"], "at": 0.6},
+    "lt": {"k": "THE MOON", "title": "Humans on another world", "sub": "Neil Armstrong and Buzz Aldrin", "at": 1.0}}
+  ],
+  "h7": [
+   {"kind": "title", "tr": "blur", "src": ["broll", 1442], "aud": -60, "title": "Apollo 11", "sub": "The race to the Moon"}
+  ]
+ }
+}

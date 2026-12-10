@@ -1,0 +1,20 @@
+{
+ "title": "Apollo 11: The Race to the Moon",
+ "sources_checked": [
+  "Launch: 16 July 1969, 9:32 a.m. EDT, Launch Complex 39A, Kennedy Space Center (NASA)",
+  "Saturn V: 363 ft tall, about 7.5 million pounds of thrust at liftoff (NASA)",
+  "Crew: Neil Armstrong (commander), Michael Collins (command module pilot), Buzz Aldrin (lunar module pilot)",
+  "Kennedy address to Congress, 25 May 1961: land a man on the Moon before the decade is out",
+  "Landing 20 July 1969, Sea of Tranquility; worldwide TV audience estimated at about 600 million",
+  "Crowd: about one million spectators around the Cape (NASA / contemporary press estimates)"
+ ],
+ "lines": [
+  {"id": "h1", "text": "July the sixteenth, nineteen sixty-nine. A million people crowd the beaches of Florida. On the launch pad stands the most powerful machine ever built."},
+  {"id": "h2", "text": "Three hundred and sixty-three feet tall. Seven and a half million pounds of thrust. And three men strapped to the top of it."},
+  {"id": "h3", "text": "Neil Armstrong. Buzz Aldrin. Michael Collins."},
+  {"id": "h4", "text": "Eight years earlier, President Kennedy had made a promise many thought was impossible. A man on the Moon, before the decade was out."},
+  {"id": "h5", "text": "Then came the countdown. The ignition. The liftoff."},
+  {"id": "h6", "text": "Four days later, the whole world was watching."},
+  {"id": "h7", "text": "This is Apollo Eleven."}
+ ]
+}

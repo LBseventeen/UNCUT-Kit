@@ -1,0 +1,22 @@
+{
+ "title": "Titanic: The Unsinkable Ship",
+ "sources_checked": [
+  "Collision with iceberg 11:40 p.m. ship's time, 14 April 1912; sank about 2:20 a.m., 15 April (British & US inquiries)",
+  "Length 882 ft 9 in; largest ship afloat when she entered service (Harland & Wolff, Belfast)",
+  "About 2,224 people aboard; 20 lifeboats with room for 1,178 (US Senate inquiry)",
+  "More than 1,500 died; about 710 rescued by RMS Carpathia",
+  "Left Southampton on her maiden voyage 10 April 1912",
+  "'Practically unsinkable' — The Shipbuilder magazine, 1911",
+  "About 37 seconds between the lookout's warning and the collision (British inquiry estimate)",
+  "New York Times front page, 16 April 1912: 'Titanic sinks four hours after hitting iceberg'"
+ ],
+ "lines": [
+  {"id": "h1", "text": "April the fourteenth, nineteen twelve. Twenty minutes to midnight. In the freezing North Atlantic, the largest ship in the world is steaming at almost full speed."},
+  {"id": "h2", "text": "Eight hundred and eighty-two feet long. More than two thousand people on board. And lifeboats for barely half of them."},
+  {"id": "h3", "text": "Dead ahead. An iceberg."},
+  {"id": "h4", "text": "Four days earlier, she had left Southampton on her maiden voyage. The most luxurious ship ever built. Called, by some, practically unsinkable."},
+  {"id": "h5", "text": "Then came the impact. The flooding. The lifeboats."},
+  {"id": "h6", "text": "By morning, more than fifteen hundred people were gone."},
+  {"id": "h7", "text": "This is the Titanic."}
+ ]
+}
