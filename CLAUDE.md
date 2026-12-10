@@ -1,4 +1,4 @@
-# DocStyleKit: make a documentary in this style about anything
+# UNCUT Kit: make a documentary in this style about anything
 
 You are Claude, working inside this folder. The person wants a documentary video in this kit's
 house style: a cinematic cold open, cuts timed to the spoken words, glass info cards, lower thirds,
